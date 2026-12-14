@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cebastian Cuthbert A. Bognot | Web Resume</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%23000'/><path d='M4 28 16 4l12 24h-6l-6-12-6 12z' fill='%23e4002b'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--panel:#f1f1f2;--line:#d4d5d8;--red:#e4002b;--text:#0b0b0c;--mute:#55585d;color-scheme:light}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{background:var(--bg);color:var(--text);font:400 16px/1.6 "IBM Plex Sans",system-ui,sans-serif}
+h1,h2,h3,.nav a,.btn{font-family:"Chakra Petch",system-ui,sans-serif}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+nav{position:sticky;top:0;z-index:5;background:#ffffffee;backdrop-filter:blur(6px);border-bottom:2px solid var(--red);display:flex;align-items:center;gap:8px;padding:0 20px;overflow-x:auto}
+.logo{font:700 18px "Chakra Petch";letter-spacing:.14em;color:var(--red);padding:16px 18px 16px 0;white-space:nowrap;text-decoration:none}
+.nav{display:flex;margin-left:auto}
+.nav a{padding:18px 14px;text-decoration:none;font-weight:500;font-size:14px;white-space:nowrap;color:var(--mute)}
+.nav a:hover{color:var(--text);background:var(--panel)}
+.hero{display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:center;max-width:1100px;margin:0 auto;padding:72px 20px 56px}
+.hero h1{font-size:clamp(40px,7vw,84px);line-height:.95;font-weight:700;text-transform:uppercase;letter-spacing:-.01em}
+.hero p.role{margin:20px 0 28px;color:var(--mute);font-size:18px}
+.btn{display:inline-block;padding:12px 26px;margin-right:10px;text-decoration:none;font-weight:700;background:var(--red);color:#fff;clip-path:polygon(0 0,calc(100% - 14px) 0,100% 14px,100% 100%,14px 100%,0 calc(100% - 14px))}
+.btn.alt{background:var(--text);color:#fff}
+.btn:hover{background:#000;color:#fff}
+.photo{position:relative;justify-self:center;width:min(100%,320px)}
+.photo img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top;clip-path:polygon(0 0,calc(100% - 40px) 0,100% 40px,100% 100%,40px 100%,0 calc(100% - 40px));filter:grayscale(.25) contrast(1.05)}
+.photo::before{content:"";position:absolute;inset:-10px 10px 10px -10px;background:var(--red);clip-path:polygon(0 0,calc(100% - 40px) 0,100% 40px,100% 100%,40px 100%,0 calc(100% - 40px));z-index:-1}
+main{max-width:1100px;margin:0 auto;padding:0 20px 40px}
+section{padding:56px 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(28px,4vw,40px);text-transform:uppercase;margin-bottom:28px;padding-left:16px;border-left:6px solid var(--red);line-height:1.1}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.card{background:var(--panel);padding:22px;border-top:3px solid var(--text);clip-path:polygon(0 0,calc(100% - 18px) 0,100% 18px,100% 100%,0 100%)}
+.card h3{font-size:18px;margin-bottom:4px}
+.card .meta{color:var(--red);font:500 14px "Chakra Petch";margin-bottom:8px}
+.card p{color:var(--mute);font-size:15px}
+.card a.link{display:inline-block;margin-top:14px;color:var(--text);font:700 14px "Chakra Petch";text-decoration:none;border-bottom:2px solid var(--red)}
+.card a.link:hover{background:var(--red);color:#fff}
+.tags{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0}
+.tags li{background:var(--panel);padding:10px 18px;font:500 15px "Chakra Petch";border-left:3px solid var(--red)}
+.contact dl{display:grid;grid-template-columns:auto 1fr;gap:10px 24px}
+.contact dt{color:var(--red);font:700 14px "Chakra Petch"}
+footer{text-align:center;background:#000;color:#fff;font-size:13px;padding:28px;border-top:4px solid var(--red)}
+.info{display:grid;grid-template-columns:auto 1fr;gap:10px 28px;max-width:640px}
+.info dt{color:var(--red);font:700 14px "Chakra Petch"}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:40px}.photo{order:-1;width:220px}}
+</style>
+</head>
+<body>
+<nav>
+  <a class="logo" href="#top">BOGNOT</a>
+  <div class="nav">
+    <a href="#personal">Personal Information</a>
+    <a href="#education">Educational Background</a>
+    <a href="#qualifications">Qualifications</a>
+    <a href="#skills">Skills</a>
+    <a href="#awards">Awards and Certifications</a>
+    <a href="#references">References</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div>
+    <h1>Cebastian Cuthbert A. Bognot</h1>
+    <p class="role">BS Information Technology student at New Era University, building skills in databases, web development and IT support.</p>
+    <a class="btn" href="#awards">View certifications</a><a class="btn alt" href="#contact">Contact me</a>
+  </div>
+  <div class="photo"><img src="photo.png" alt="Portrait of Cebastian Cuthbert A. Bognot"></div>
+</header>
+
+<main>
+<section id="personal">
+  <h2>Personal Information</h2>
+  <dl class="info">
+    <dt>Age</dt><dd>19 years old</dd>
+    <dt>Place of birth</dt><dd>Kitcharao, Agusan del Norte</dd>
+    <dt>Civil status</dt><dd>Single</dd>
+    <dt>Nationality</dt><dd>Filipino</dd>
+    <dt>Location</dt><dd>Quezon City</dd>
+  </dl>
+</section>
+
+<section id="education">
+  <h2>Educational Background</h2>
+  <div class="grid">
+    <article class="card"><h3>New Era University</h3><p class="meta">Present</p><p>Bachelor of Science in Information Technology, sophomore.</p></article>
+    <article class="card"><h3>South East Asian Institute of Trade and Technology</h3><p class="meta">Senior High School, 2025</p><p>Graduated with High Honors.</p></article>
+    <article class="card"><h3>Commonwealth High School</h3><p class="meta">Junior High School, 2023</p><p>Graduated with Honors.</p></article>
+    <article class="card"><h3>Christian Family Centre School Foundation Inc.</h3><p class="meta">Elementary, 2019</p><p>Graduated with Honors.</p></article>
+  </div>
+</section>
+
+<section id="qualifications">
+  <h2>Qualifications</h2>
+  <div class="grid">
+    <article class="card"><h3>Database fundamentals</h3><p>Completed SQL and Relational Databases 101 through Cognitive Class, and earned the Oracle AI Database Certified Foundations Associate.</p></article>
+    <article class="card"><h3>Cloud and AI foundations</h3><p>Holds two Oracle Cloud Infrastructure Foundations Associate certifications: one in cloud, one in AI.</p></article>
+    <article class="card"><h3>Consistent academic record</h3><p>Honors from elementary through senior high school, including High Honors in senior high.</p></article>
+    <article class="card"><h3>Work experience</h3><p>No formal work experience yet. Looking for an entry-level IT support or junior technical role.</p></article>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <ul class="tags">
+    <li>HTML and CSS (basic)</li><li>SQL and relational databases</li><li>Microsoft Word</li><li>Canva</li><li>Video editing</li><li>Oracle Cloud fundamentals</li>
+  </ul>
+</section>
+
+<section id="awards">
+  <h2>Awards and Certifications</h2>
+  <div class="grid">
+    <article class="card"><h3>Oracle Cloud Infrastructure Certified AI Foundations Associate</h3><p class="meta">Oracle</p><a class="link" href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=176EAEFB847D5B139913815A514941FE87648FD65A8D94464B83A91424EF976C" target="_blank" rel="noopener">View certificate</a></article>
+    <article class="card"><h3>Oracle AI Database Certified Foundations Associate</h3><p class="meta">Oracle</p><a class="link" href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=7D15C470B93FEF77D9980BD00FB92A5D12F0707EDB80CE7AECE3164206BA0F79" target="_blank" rel="noopener">View certificate</a></article>
+    <article class="card"><h3>Oracle Cloud Infrastructure Certified Foundations Associate</h3><p class="meta">Oracle</p><a class="link" href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=4DB6B79E74BFC778ECE387A9893980E4C0ED9EB2566D960EF70C349010F16A7C" target="_blank" rel="noopener">View certificate</a></article>
+    <article class="card"><h3>SQL and Relational Databases 101</h3><p class="meta">Cognitive Class</p><a class="link" href="https://courses.cognitiveclass.ai/certificates/f1e9fbd5bae248ada4742a40e0d355d2" target="_blank" rel="noopener">View certificate</a></article>
+    </div>
+</section>
+
+<section id="references">
+  <h2>References</h2>
+  <div class="grid">
+    <article class="card"><h3>Jeremias Esperanza</h3><p class="meta">Professor, New Era University</p><a class="link" href="mailto:jcesperanza@neu.edu.ph">jcesperanza@neu.edu.ph</a></article>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Contact</h2>
+  <dl>
+    <dt>Email</dt><dd><a href="mailto:cebastiancuthbert9@gmail.com">cebastiancuthbert9@gmail.com</a></dd>
+    <dt>Phone</dt><dd><a href="tel:+639928342048">0992 834 2048</a></dd>
+    <dt>Location</dt><dd>Quezon City</dd>
+  </dl>
+</section>
+</main>
+<footer>© 2026 Cebastian Cuthbert A. Bognot.</footer>
+</body>
+</html>
